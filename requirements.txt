@@ -1,0 +1,13 @@
+# Google Sheets API (CRUD)
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+
+# Env / .env
+python-dotenv
+
+# Mini CRM backend
+fastapi
+uvicorn
+watchdog

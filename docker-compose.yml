@@ -1,0 +1,22 @@
+services:
+  crm-api:
+    container_name: crm-api
+    build:
+      context: .
+      dockerfile: docker/fastapi/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./:/app
+    working_dir: /app
+    command: >
+      sh -c "test -d /app/src &&
+      watchmedo auto-restart
+      --directory=/app/src
+      --patterns=*.py
+      --recursive
+      --
+      uvicorn src.crm.api.crm_api:app
+      --host 0.0.0.0
+      --port 8000"
+    restart: unless-stopped

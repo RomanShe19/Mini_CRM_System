@@ -1,0 +1,11 @@
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.git
+.idea
+.cursor
+data/*.sqlite3
+data/*.sqlite3-journal
+archive

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / editor
+.idea/
+.vscode/
+.cursor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+
+# Local app settings/secrets
+ui/google_settings.txt
+integrations/google/*.json
+!integrations/google/__init__.py
+
+# SQLite data
+data/*.sqlite3
+data/*.sqlite3-journal
+
+# Runtime artifacts
+*.log
+*.tmp
+
+# Build/archive artifacts
+archive/
+*.zip
